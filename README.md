@@ -3,3 +3,4 @@ Bu günlükte öğrendiğim yeni konuları ve kısa notlarımı düzenli olarak 
 ## Notlar
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 11.12.2026 | Git ve GitHub kullanımı | [listeler/git-github.md](listeler/git-github.md) |
